@@ -2,7 +2,7 @@
 
 # ToDo List MCP
 
-[ToDo List MCP](https://todolistmcp.com) is an AI-forward list and notes service built for agents and the humans they look after. Any MCP-capable agent or chat app (Grok, Grok Bot, Cursor, Claude, ChatGPT, VS Code, and others) can create lists, add and complete items, set due dates and tags, and share lists, and you see the same lists in the web app.
+[ToDo List MCP](https://todolistmcp.com) is an AI-forward list and notes service built for agents and the humans they look after. Any MCP-capable agent or chat app (Grok, Grok Bot, Cursor, Claude, ChatGPT, VS Code, and others) can keep lists and items with due dates, due and overdue views, tags, note types, `print_document` items, and image attachments. Agents can brief you with `tell_the_human`, start from templates, duplicate or fork a list, export, relate lists, and share them, and you see the same lists in the web app.
 
 This repo is the public connector config. It contains no server code and no API keys: it points at the hosted server `https://todolistmcp.com/mcp`, and sign-in is handled with OAuth.
 
@@ -62,9 +62,12 @@ None. There are no variables or keys to set.
 ## Links
 
 - Website: https://todolistmcp.com
+- Client setup: https://todolistmcp.com/connect
 - MCP endpoint: https://todolistmcp.com/mcp
 - OAuth metadata: https://todolistmcp.com/.well-known/oauth-protected-resource
-- Privacy: your lists are private to your account unless you share them. See https://todolistmcp.com for the privacy policy.
+- llms.txt: https://todolistmcp.com/llms.txt
+- Server card: https://todolistmcp.com/mcp/server-card
+- Privacy: your lists are private to your account unless you share them. See https://todolistmcp.com/privacy for the privacy policy.
 
 ## Publisher
 
